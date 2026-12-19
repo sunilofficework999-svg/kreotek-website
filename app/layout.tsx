@@ -5,6 +5,7 @@ import Navbar from "@/components/layout/Navbar";
 import Footer from "@/components/layout/Footer";
 import ThemeProvider from "@/components/ThemeProvider";
 import ThemeConfigurator from "@/components/ThemeConfigurator";
+import ScrollToTop from "@/components/ScrollToTop";
 import { siteConfig } from "@/lib/constants";
 
 const inter = Inter({
@@ -79,6 +80,7 @@ export default function RootLayout({
           <main>{children}</main>
           <Footer />
           <ThemeConfigurator />
+          <ScrollToTop />
         </ThemeProvider>
       </body>
     </html>

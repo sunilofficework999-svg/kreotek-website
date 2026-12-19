@@ -14,6 +14,10 @@ export interface ProductTheme {
   ribbonBottom: string;
   ribbonTurn: string;
   ribbonRail: string;
+  /** Active-tab underline on the home "Our Products" section. */
+  dot: string;
+  /** Lightest tint for the product card background. */
+  cardBg: string;
 }
 
 export const productThemes: Record<ProductColor, ProductTheme> = {
@@ -27,6 +31,8 @@ export const productThemes: Record<ProductColor, ProductTheme> = {
     ribbonBottom: "bg-gradient-to-l from-primary-500 to-primary-600",
     ribbonTurn: "border-primary-500",
     ribbonRail: "bg-gradient-to-b from-primary-400 to-primary-600",
+    dot: "bg-primary-500",
+    cardBg: "bg-[#FFF6F5] dark:bg-primary-500/[0.06]",
   },
   emerald: {
     glow: "bg-emerald-500",
@@ -38,6 +44,8 @@ export const productThemes: Record<ProductColor, ProductTheme> = {
     ribbonBottom: "bg-gradient-to-l from-emerald-500 to-emerald-600",
     ribbonTurn: "border-emerald-500",
     ribbonRail: "bg-gradient-to-b from-emerald-400 to-emerald-600",
+    dot: "bg-emerald-500",
+    cardBg: "bg-[#F2FBF6] dark:bg-emerald-500/[0.06]",
   },
   violet: {
     glow: "bg-violet-500",
@@ -49,6 +57,8 @@ export const productThemes: Record<ProductColor, ProductTheme> = {
     ribbonBottom: "bg-gradient-to-l from-violet-500 to-violet-600",
     ribbonTurn: "border-violet-500",
     ribbonRail: "bg-gradient-to-b from-violet-400 to-violet-600",
+    dot: "bg-violet-500",
+    cardBg: "bg-[#F8F5FF] dark:bg-violet-500/[0.06]",
   },
 };
 
