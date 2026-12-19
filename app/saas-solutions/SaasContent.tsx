@@ -93,12 +93,17 @@ export default function SaasContent() {
                     ))}
                   </div>
 
-                  <Button href="/contact" variant={theme.buttonVariant}>
-                    Request Demo
+                  <div className="flex flex-wrap gap-3">
+                  <Button href={`/saas-solutions/${product.slug}`} variant={theme.buttonVariant}>
+                    View Details
                     <svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M17 8l4 4m0 0l-4 4m4-4H3"/>
                     </svg>
                   </Button>
+                  <Button href="/contact" variant="secondary">
+                    Request Demo
+                  </Button>
+                  </div>
                 </div>
               </motion.div>
               );

@@ -10,9 +10,9 @@ const footerLinks = {
   ],
   solutions: [
     { label: "SaaS Solutions", href: "/saas-solutions" },
-    { label: "VisitorDesk", href: "/saas-solutions" },
-    { label: "OrderDesk", href: "/saas-solutions" },
-    { label: "TrackDesk", href: "/saas-solutions" },
+    { label: "VisitorDesk", href: "/saas-solutions/visitordesk" },
+    { label: "TrackDesk", href: "/saas-solutions/trackdesk" },
+    { label: "OrderDesk", href: "/saas-solutions/orderdesk" },
     { label: "Web Development", href: "/services" },
   ],
   services: [

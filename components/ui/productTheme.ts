@@ -9,6 +9,11 @@ export interface ProductTheme {
   icon: string;
   tagline: string;
   buttonVariant: "primary" | "outline";
+  /** Journey-path ribbon on the "How it works" section. */
+  ribbonTop: string;
+  ribbonBottom: string;
+  ribbonTurn: string;
+  ribbonRail: string;
 }
 
 export const productThemes: Record<ProductColor, ProductTheme> = {
@@ -18,6 +23,10 @@ export const productThemes: Record<ProductColor, ProductTheme> = {
     icon: "text-primary-600",
     tagline: "text-primary-600",
     buttonVariant: "primary",
+    ribbonTop: "bg-gradient-to-r from-primary-400 to-primary-500",
+    ribbonBottom: "bg-gradient-to-l from-primary-500 to-primary-600",
+    ribbonTurn: "border-primary-500",
+    ribbonRail: "bg-gradient-to-b from-primary-400 to-primary-600",
   },
   emerald: {
     glow: "bg-emerald-500",
@@ -25,6 +34,10 @@ export const productThemes: Record<ProductColor, ProductTheme> = {
     icon: "text-emerald-400",
     tagline: "text-emerald-400",
     buttonVariant: "outline",
+    ribbonTop: "bg-gradient-to-r from-emerald-400 to-emerald-500",
+    ribbonBottom: "bg-gradient-to-l from-emerald-500 to-emerald-600",
+    ribbonTurn: "border-emerald-500",
+    ribbonRail: "bg-gradient-to-b from-emerald-400 to-emerald-600",
   },
   violet: {
     glow: "bg-violet-500",
@@ -32,6 +45,10 @@ export const productThemes: Record<ProductColor, ProductTheme> = {
     icon: "text-violet-600 dark:text-violet-400",
     tagline: "text-violet-600 dark:text-violet-400",
     buttonVariant: "outline",
+    ribbonTop: "bg-gradient-to-r from-violet-400 to-violet-500",
+    ribbonBottom: "bg-gradient-to-l from-violet-500 to-violet-600",
+    ribbonTurn: "border-violet-500",
+    ribbonRail: "bg-gradient-to-b from-violet-400 to-violet-600",
   },
 };
 

@@ -1,5 +1,5 @@
 import { MetadataRoute } from "next";
-import { siteConfig } from "@/lib/constants";
+import { siteConfig, products } from "@/lib/constants";
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const routes = [
@@ -7,6 +7,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/about",
     "/services",
     "/saas-solutions",
+    ...products.map((product) => `/saas-solutions/${product.slug}`),
     "/contact",
     "/privacy-policy",
   ];
